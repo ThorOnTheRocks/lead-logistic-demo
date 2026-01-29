@@ -1,17 +1,74 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import Features from '../components/Features.astro';
+import LeadForm from '../components/LeadForm';
 
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="LogiTech - Intelligent Logistic Automation">
+	<Navbar />
+	
+	<main>
+		<Hero />
+		<Features />
+
+		<section id="contact" class="contact-section">
+			<div class="container">
+				<div class="contact-grid">
+					<div class="contact-info">
+						<h2>Ready to Optimize?</h2>
+						<p>
+							Join 500+ forward-thinking logistic companies using our engine to drive efficiency.
+						</p>
+						<p>
+							Fill out the form to schedule a personalized demo and see how LogiTech can transform your supply chain.
+						</p>
+					</div>
+					
+					<div class="contact-form-wrapper glass-card">
+						<LeadForm client:load />
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container text-center">
+			<p>&copy; {new Date().getFullYear()} LogiTech. All rights reserved.</p>
+		</div>
+	</footer>
+</Layout>
+
+<style>
+	.contact-section {
+		background: linear-gradient(to top, rgba(11, 15, 25, 1), rgba(21, 27, 43, 0.5));
+	}
+
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: var(--spacing-xl);
+		align-items: center;
+	}
+
+	.contact-form-wrapper {
+		padding: var(--spacing-lg);
+	}
+
+	footer {
+		padding: var(--spacing-lg) 0;
+		border-top: 1px solid rgba(255, 255, 255, 0.05);
+		color: var(--color-text-muted);
+		font-size: 0.875rem;
+	}
+
+	@media (max-width: 768px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+			gap: var(--spacing-lg);
+		}
+	}
+</style>

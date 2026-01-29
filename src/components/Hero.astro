@@ -1,0 +1,133 @@
+---
+---
+
+<section class="hero">
+  <div class="background-glow"></div>
+  <div class="container hero-content">
+    <div class="badge">New: AI-Powered Logistics</div>
+    <h1 class="hero-title">
+      Automate Your Supply Chain with <span class="text-gradient">Intelligent Logic</span>
+    </h1>
+    <p class="hero-subtitle">
+      Stop managing spreadsheets and start managing growth. Our chaotic-good logistic engine transforms complex workflows into seamless automated operations.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Start Automating Now</a>
+      <a href="#how-it-works" class="btn btn-outline">View Demo</a>
+    </div>
+    
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-value">99.9%</span>
+        <span class="stat-label">Uptime</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">10x</span>
+        <span class="stat-label">Faster Processing</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">500+</span>
+        <span class="stat-label">Integrations</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding-top: 80px; /* Offset for navbar */
+  }
+
+  .background-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(56, 189, 248, 0.15) 0%, rgba(11, 15, 25, 0) 70%);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+  }
+
+  .badge {
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--color-primary);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+    display: inline-block;
+  }
+
+  .hero-title {
+    margin-bottom: var(--spacing-md);
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    width: 100%;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    font-family: var(--font-display);
+  }
+
+  .stat-label {
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  @media (max-width: 768px) {
+    .hero-title { font-size: 2.5rem; }
+    .hero-actions { flex-direction: column; width: 100%; }
+    .btn { width: 100%; }
+    .stats-grid { gap: var(--spacing-md); }
+    .stat-value { font-size: 1.5rem; }
+  }
+</style>
